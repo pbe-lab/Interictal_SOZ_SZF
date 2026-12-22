@@ -90,6 +90,13 @@ Patient data are not included in this repository. Scripts expect a struct `resul
 
 Run the scripts in numerical order
 
+script01 extracts 1/f and entropy features from neural data
+script02 builds node-level tables which are used for LMEs and SOZ prediction; also builds patient level feature vectors for outcome prediction
+script03 runs nested LMEs
+script04 generates patient level summaries of 1/f, Hout, and Hin differences between SOZ and non-SOZ, generates three-panel figure in style of Fig 2
+script05 runs node level SOZ prediction models under leave-one-out cross validation, generates four-panel figure in style of Fig 4
+script06 runs patient level outcome prediction models under leave-one-out cross validation and generates their null distributions with 10,000 permutations
+
 ## Citation
 
 If you use this code, please cite the paper above.
