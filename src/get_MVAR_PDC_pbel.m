@@ -1,5 +1,10 @@
 function [PDC, APDC] = get_MVAR_PDC_pbel(A, nf, Q, mode, Fs, flag_verbose,varargin)
 
+% adapted from
+% Khalilian-Gourtani A, Wang R, Chen X, Yu L, Dugan P, Friedman D, Doyle W, Devinsky O, Wang Y, Flinker A. 
+% A corollary discharge circuit in human speech. Proc Natl Acad Sci U S A. 2024 Dec 10; 121(50):e2404121121. 
+% doi: 10.1073/pnas.2404121121. Epub 2024 Dec 3. PMID: 39625978; PMCID: PMC11648673.
+
 	% A is the size nd x nd x p x ns
 	% nd: number of nodes
 	% p : model order
